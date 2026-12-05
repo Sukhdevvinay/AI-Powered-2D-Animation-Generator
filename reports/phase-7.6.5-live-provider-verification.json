@@ -1,0 +1,163 @@
+{
+  "milestone": "Phase 7.6.5 live-provider verification",
+  "generatedAt": "2026-11-30T05:58:31.202Z",
+  "updatedAt": "2026-11-30T06:31:28.2848589Z",
+  "provider": "OpenRouter",
+  "configuredModel": "openrouter/free",
+  "dataHandling": "User authorized one emotional-animation request, one initial repair request, and one fresh synthetic repair request with at most one correction; the fresh repair succeeded on its first response, so no correction was sent. No user project content or credentials are included.",
+  "scenarios": {
+    "emotionalAnimation": {
+      "status": "browser_verified",
+      "prompt": "Animate the existing character Maya through a clear facial-emotion arc over 10 seconds: neutral, happy, sad, then neutral again. Use smooth transitions and brief holds, preserve her existing body pose, and do not add or remove objects.",
+      "requests": [
+        {
+          "httpStatus": 200,
+          "contentType": "application/json",
+          "requestId": null,
+          "responseId": "gen-1796018324-9Y1zX3uY20nAU1arMs2N",
+          "returnedModel": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "responseEnvelopeJson": true,
+          "finishReason": "stop",
+          "usage": {
+            "inputTokens": 10631,
+            "outputTokens": 1741,
+            "totalTokens": 12372
+          }
+        }
+      ],
+      "plan": {
+        "summary": "Animate Maya's facial emotions over 10 seconds: neutral (hold), transition to happy (hold), transition to sad (hold), transition back to neutral (hold). Uses apply_character_emotion_sequence with smooth ease-in-out transitions, brief holds, and syncBodyPose:false to preserve existing body pose. No objects added or removed.",
+        "unsupportedCapabilities": [],
+        "operations": [
+          {
+            "tool": "apply_character_emotion_sequence",
+            "args": {
+              "characterId": "maya",
+              "startFrame": 0,
+              "intensity": 1,
+              "easing": "ease-in-out",
+              "syncBodyPose": false,
+              "replaceExisting": true,
+              "emotions": [
+                {
+                  "expression": "neutral",
+                  "durationFrames": 1,
+                  "holdFrames": 45
+                },
+                {
+                  "expression": "happy",
+                  "durationFrames": 30,
+                  "holdFrames": 45
+                },
+                {
+                  "expression": "sad",
+                  "durationFrames": 30,
+                  "holdFrames": 45
+                },
+                {
+                  "expression": "neutral",
+                  "durationFrames": 30,
+                  "holdFrames": 45
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "operationTools": [
+        "apply_character_emotion_sequence"
+      ],
+      "unsupportedCapabilities": [],
+      "localExecution": {
+        "status": "passed",
+        "objectCount": 1,
+        "warnings": []
+      },
+      "browserVerification": {
+        "status": "passed",
+        "method": "Loaded a one-character synthetic project and replayed the exact provider-generated plan through one locally intercepted browser request; no additional provider call.",
+        "appliedOperations": 1,
+        "sampledTimesSeconds": [2.5, 5.5, 8.5],
+        "visualResult": "Happy, sad, and return-to-neutral facial states were visibly distinct across the sampled frames. The body pose remained unchanged. Screenshots are attached to the QA conversation; no separate image files were saved."
+      }
+    },
+    "sceneRepair": {
+      "status": "passed",
+      "prompt": "Propose one small, editable repair plan for the current project.\nAddress only the listed geometry or declared layer issues. Preserve unrelated objects and existing animation.\nUse only supported tools. Do not invent semantic facts, delete objects, or claim that a warning is resolved unless the proposed operations do so.\nInclude validate_project and analyze_scene_quality with timeline:true as final validation operations.\nWarnings: [{\"code\":\"object_outside_stage\",\"objectId\":\"defect-box\",\"message\":\"\\\"defect-box\\\" extends beyond the right edge of the stage.\"}]",
+      "requests": [
+        {
+          "httpStatus": 200,
+          "contentType": "application/json",
+          "requestId": null,
+          "responseId": "gen-1796018354-fkcu67kGBxbWoZD2thuH",
+          "returnedModel": "nvidia/nemotron-3.5-super-vl:free",
+          "responseEnvelopeJson": true,
+          "finishReason": "stop",
+          "usage": {
+            "inputTokens": 5011,
+            "outputTokens": 604,
+            "totalTokens": 5615
+          }
+        },
+        {
+          "httpStatus": 200,
+          "contentType": "application/json",
+          "requestId": null,
+          "responseId": "gen-1796019931-FTr2cDyADEj0wmDonhf1",
+          "returnedModel": "nvidia/nemotron-3.5-super-vl:free",
+          "responseEnvelopeJson": true,
+          "finishReason": "stop",
+          "usage": {
+            "inputTokens": 4946,
+            "outputTokens": 569,
+            "totalTokens": 5515
+          }
+        }
+      ],
+      "beforeWarnings": [
+        {
+          "code": "object_outside_stage",
+          "objectId": "defect-box",
+          "message": "\"defect-box\" extends beyond the right edge of the stage."
+        }
+      ],
+      "localValidationOutcome": {
+        "status": "passed",
+        "detail": "The earlier provider proposal did not pass local validation; its test runner blocked the planned correction before network transmission. After separate user approval, a fresh synthetic repair request succeeded on the first response. Validation reduced warnings from 1 to 0, resolved 1, introduced 0, and preserved the original project until explicit apply.",
+        "acceptedPlan": {
+          "summary": "Move defect-box fully inside the right stage edge.",
+          "unsupportedCapabilities": [],
+          "operations": [
+            {
+              "tool": "set_object_property",
+              "args": {
+                "objectId": "defect-box",
+                "property": "x",
+                "value": 1250
+              }
+            },
+            {
+              "tool": "validate_project",
+              "args": {}
+            },
+            {
+              "tool": "analyze_scene_quality",
+              "args": {
+                "timeline": true
+              }
+            }
+          ]
+        }
+      },
+      "browserVerification": {
+        "status": "passed",
+        "method": "Replayed the exact accepted provider plan through one locally intercepted browser request on the matching synthetic defect project; no additional provider call.",
+        "preview": "Read-only preview left the source project unchanged until explicit apply.",
+        "applied": true,
+        "visualResult": "The red rectangle rendered fully within the stage after apply. Post-apply scene analysis reported no configured quality warnings.",
+        "screenshots": "Attached to the QA conversation; no separate image files were saved."
+      },
+      "followUpAuthorizationNeeded": null
+    }
+  }
+}

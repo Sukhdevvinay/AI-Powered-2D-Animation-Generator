@@ -1,0 +1,2263 @@
+{
+  "milestone": "7.7.6",
+  "generatedAt": "2026-11-29T15:52:17.866Z",
+  "model": "openai/gpt-4o-mini",
+  "provider": "openrouter",
+  "exactProviderUsage": "Captured from provider response usage.prompt_tokens when --live is used and the provider supplies usage.",
+  "estimateMethod": "Characters divided by four; component attribution is approximate until a compatible tokenizer is installed.",
+  "scenarios": [
+    {
+      "name": "empty",
+      "mode": "scene",
+      "project": {
+        "objectCount": 0,
+        "characterCount": 0,
+        "assemblyCount": 0,
+        "assetCount": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "messageCount": 2,
+          "systemPrompt": {
+            "characters": 25822,
+            "estimatedTokens": 6456,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "userMessage": {
+            "characters": 203,
+            "estimatedTokens": 51,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "retryContext": {
+            "messages": [],
+            "characters": 0,
+            "estimatedTokens": 0,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "estimatedInputTokens": 7201,
+          "toolSchemas": {
+            "total": {
+              "characters": 8615,
+              "estimatedTokens": 2154,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "tools": [
+              {
+                "name": "create_assembly",
+                "characters": 1732,
+                "estimatedTokens": 433,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "analyze_scene_quality",
+                "characters": 929,
+                "estimatedTokens": 233,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "add_object",
+                "characters": 896,
+                "estimatedTokens": 224,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "create_template",
+                "characters": 592,
+                "estimatedTokens": 148,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_property",
+                "characters": 493,
+                "estimatedTokens": 124,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "attach_object",
+                "characters": 401,
+                "estimatedTokens": 101,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "group_objects",
+                "characters": 371,
+                "estimatedTokens": 93,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "define_anchor",
+                "characters": 343,
+                "estimatedTokens": 86,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "preview_animation",
+                "characters": 334,
+                "estimatedTokens": 84,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_parent",
+                "characters": 307,
+                "estimatedTokens": 77,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "detach_object",
+                "characters": 261,
+                "estimatedTokens": 66,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_object_property",
+                "characters": 259,
+                "estimatedTokens": 65,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_scene_duration",
+                "characters": 253,
+                "estimatedTokens": 64,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "duplicate_object",
+                "characters": 241,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "reorder_layer",
+                "characters": 244,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "ungroup_assembly",
+                "characters": 220,
+                "estimatedTokens": 55,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "inspect_anchors",
+                "characters": 216,
+                "estimatedTokens": 54,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_relationships",
+                "characters": 199,
+                "estimatedTokens": 50,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "delete_object",
+                "characters": 179,
+                "estimatedTokens": 45,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_project",
+                "characters": 164,
+                "estimatedTokens": 41,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              }
+            ]
+          },
+          "projectContext": {
+            "userRequest": {
+              "characters": 38,
+              "estimatedTokens": 10,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "stageAndDuration": {
+              "characters": 58,
+              "estimatedTokens": 15,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "registeredTemplates": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "importedArtworkSearch": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assets": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "objects": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "characters": {
+              "count": 0,
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assemblies": {
+              "count": 0,
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "keyframes": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "totalProjectContext": {
+              "characters": 133,
+              "estimatedTokens": 34,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            }
+          }
+        }
+      ],
+      "initialEstimatedInputTokens": 7201,
+      "retryCount": 0,
+      "retryEstimatedInputTokens": 0,
+      "cumulativeEstimatedInputTokens": 7201,
+      "repairSuccess": null,
+      "validationFailures": 0,
+      "unsupportedOptimizationCases": [],
+      "beforeEstimatedInputTokens": 11302,
+      "afterEstimatedInputTokens": 7201,
+      "beforeCumulativeEstimatedInputTokens": 11302,
+      "estimatedReductionPercent": 36.29,
+      "cumulativeReductionPercent": 36.29,
+      "providerUsage": [],
+      "measurementMode": "mock request capture with character-count estimates"
+    },
+    {
+      "name": "small-park-2-characters",
+      "mode": "scene",
+      "project": {
+        "objectCount": 4,
+        "characterCount": 2,
+        "assemblyCount": 2,
+        "assetCount": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "messageCount": 2,
+          "systemPrompt": {
+            "characters": 25822,
+            "estimatedTokens": 6456,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "userMessage": {
+            "characters": 20484,
+            "estimatedTokens": 5121,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "retryContext": {
+            "messages": [],
+            "characters": 0,
+            "estimatedTokens": 0,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "estimatedInputTokens": 13067,
+          "toolSchemas": {
+            "total": {
+              "characters": 8615,
+              "estimatedTokens": 2154,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "tools": [
+              {
+                "name": "create_assembly",
+                "characters": 1732,
+                "estimatedTokens": 433,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "analyze_scene_quality",
+                "characters": 929,
+                "estimatedTokens": 233,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "add_object",
+                "characters": 896,
+                "estimatedTokens": 224,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "create_template",
+                "characters": 592,
+                "estimatedTokens": 148,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_property",
+                "characters": 493,
+                "estimatedTokens": 124,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "attach_object",
+                "characters": 401,
+                "estimatedTokens": 101,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "group_objects",
+                "characters": 371,
+                "estimatedTokens": 93,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "define_anchor",
+                "characters": 343,
+                "estimatedTokens": 86,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "preview_animation",
+                "characters": 334,
+                "estimatedTokens": 84,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_parent",
+                "characters": 307,
+                "estimatedTokens": 77,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "detach_object",
+                "characters": 261,
+                "estimatedTokens": 66,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_object_property",
+                "characters": 259,
+                "estimatedTokens": 65,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_scene_duration",
+                "characters": 253,
+                "estimatedTokens": 64,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "duplicate_object",
+                "characters": 241,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "reorder_layer",
+                "characters": 244,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "ungroup_assembly",
+                "characters": 220,
+                "estimatedTokens": 55,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "inspect_anchors",
+                "characters": 216,
+                "estimatedTokens": 54,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_relationships",
+                "characters": 199,
+                "estimatedTokens": 50,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "delete_object",
+                "characters": 179,
+                "estimatedTokens": 45,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_project",
+                "characters": 164,
+                "estimatedTokens": 41,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              }
+            ]
+          },
+          "projectContext": {
+            "userRequest": {
+              "characters": 38,
+              "estimatedTokens": 10,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "stageAndDuration": {
+              "characters": 58,
+              "estimatedTokens": 15,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "registeredTemplates": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "importedArtworkSearch": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assets": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "objects": {
+              "characters": 20283,
+              "estimatedTokens": 5071,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "characters": {
+              "count": 2,
+              "characters": 17970,
+              "estimatedTokens": 4493,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assemblies": {
+              "count": 2,
+              "characters": 2314,
+              "estimatedTokens": 579,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "keyframes": {
+              "characters": 12100,
+              "estimatedTokens": 3025,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "totalProjectContext": {
+              "characters": 20414,
+              "estimatedTokens": 5104,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            }
+          }
+        }
+      ],
+      "initialEstimatedInputTokens": 13067,
+      "retryCount": 0,
+      "retryEstimatedInputTokens": 0,
+      "cumulativeEstimatedInputTokens": 13067,
+      "repairSuccess": null,
+      "validationFailures": 0,
+      "unsupportedOptimizationCases": [],
+      "beforeEstimatedInputTokens": 23333,
+      "afterEstimatedInputTokens": 13067,
+      "beforeCumulativeEstimatedInputTokens": 23333,
+      "estimatedReductionPercent": 44,
+      "cumulativeReductionPercent": 44,
+      "providerUsage": [],
+      "measurementMode": "mock request capture with character-count estimates"
+    },
+    {
+      "name": "medium-park-24-objects",
+      "mode": "scene",
+      "project": {
+        "objectCount": 28,
+        "characterCount": 2,
+        "assemblyCount": 2,
+        "assetCount": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "messageCount": 2,
+          "systemPrompt": {
+            "characters": 25822,
+            "estimatedTokens": 6456,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "userMessage": {
+            "characters": 22525,
+            "estimatedTokens": 5632,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "retryContext": {
+            "messages": [],
+            "characters": 0,
+            "estimatedTokens": 0,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "estimatedInputTokens": 13689,
+          "toolSchemas": {
+            "total": {
+              "characters": 8615,
+              "estimatedTokens": 2154,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "tools": [
+              {
+                "name": "create_assembly",
+                "characters": 1732,
+                "estimatedTokens": 433,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "analyze_scene_quality",
+                "characters": 929,
+                "estimatedTokens": 233,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "add_object",
+                "characters": 896,
+                "estimatedTokens": 224,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "create_template",
+                "characters": 592,
+                "estimatedTokens": 148,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_property",
+                "characters": 493,
+                "estimatedTokens": 124,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "attach_object",
+                "characters": 401,
+                "estimatedTokens": 101,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "group_objects",
+                "characters": 371,
+                "estimatedTokens": 93,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "define_anchor",
+                "characters": 343,
+                "estimatedTokens": 86,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "preview_animation",
+                "characters": 334,
+                "estimatedTokens": 84,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_parent",
+                "characters": 307,
+                "estimatedTokens": 77,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "detach_object",
+                "characters": 261,
+                "estimatedTokens": 66,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_object_property",
+                "characters": 259,
+                "estimatedTokens": 65,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_scene_duration",
+                "characters": 253,
+                "estimatedTokens": 64,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "duplicate_object",
+                "characters": 241,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "reorder_layer",
+                "characters": 244,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "ungroup_assembly",
+                "characters": 220,
+                "estimatedTokens": 55,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "inspect_anchors",
+                "characters": 216,
+                "estimatedTokens": 54,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_relationships",
+                "characters": 199,
+                "estimatedTokens": 50,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "delete_object",
+                "characters": 179,
+                "estimatedTokens": 45,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_project",
+                "characters": 164,
+                "estimatedTokens": 41,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              }
+            ]
+          },
+          "projectContext": {
+            "userRequest": {
+              "characters": 38,
+              "estimatedTokens": 10,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "stageAndDuration": {
+              "characters": 58,
+              "estimatedTokens": 15,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "registeredTemplates": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "importedArtworkSearch": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assets": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "objects": {
+              "characters": 22324,
+              "estimatedTokens": 5581,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "characters": {
+              "count": 2,
+              "characters": 17970,
+              "estimatedTokens": 4493,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assemblies": {
+              "count": 2,
+              "characters": 2314,
+              "estimatedTokens": 579,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "keyframes": {
+              "characters": 12546,
+              "estimatedTokens": 3137,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "totalProjectContext": {
+              "characters": 22455,
+              "estimatedTokens": 5614,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            }
+          }
+        }
+      ],
+      "initialEstimatedInputTokens": 13689,
+      "retryCount": 0,
+      "retryEstimatedInputTokens": 0,
+      "cumulativeEstimatedInputTokens": 13689,
+      "repairSuccess": null,
+      "validationFailures": 0,
+      "unsupportedOptimizationCases": [],
+      "beforeEstimatedInputTokens": 24471,
+      "afterEstimatedInputTokens": 13689,
+      "beforeCumulativeEstimatedInputTokens": 24471,
+      "estimatedReductionPercent": 44.06,
+      "cumulativeReductionPercent": 44.06,
+      "providerUsage": [],
+      "measurementMode": "mock request capture with character-count estimates"
+    },
+    {
+      "name": "large-animated-project",
+      "mode": "scene",
+      "project": {
+        "objectCount": 48,
+        "characterCount": 10,
+        "assemblyCount": 14,
+        "assetCount": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "messageCount": 2,
+          "systemPrompt": {
+            "characters": 25822,
+            "estimatedTokens": 6456,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "userMessage": {
+            "characters": 131766,
+            "estimatedTokens": 32942,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "retryContext": {
+            "messages": [],
+            "characters": 0,
+            "estimatedTokens": 0,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "estimatedInputTokens": 45311,
+          "toolSchemas": {
+            "total": {
+              "characters": 8615,
+              "estimatedTokens": 2154,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "tools": [
+              {
+                "name": "create_assembly",
+                "characters": 1732,
+                "estimatedTokens": 433,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "analyze_scene_quality",
+                "characters": 929,
+                "estimatedTokens": 233,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "add_object",
+                "characters": 896,
+                "estimatedTokens": 224,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "create_template",
+                "characters": 592,
+                "estimatedTokens": 148,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_property",
+                "characters": 493,
+                "estimatedTokens": 124,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "attach_object",
+                "characters": 401,
+                "estimatedTokens": 101,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "group_objects",
+                "characters": 371,
+                "estimatedTokens": 93,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "define_anchor",
+                "characters": 343,
+                "estimatedTokens": 86,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "preview_animation",
+                "characters": 334,
+                "estimatedTokens": 84,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_parent",
+                "characters": 307,
+                "estimatedTokens": 77,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "detach_object",
+                "characters": 261,
+                "estimatedTokens": 66,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_object_property",
+                "characters": 259,
+                "estimatedTokens": 65,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_scene_duration",
+                "characters": 253,
+                "estimatedTokens": 64,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "duplicate_object",
+                "characters": 241,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "reorder_layer",
+                "characters": 244,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "ungroup_assembly",
+                "characters": 220,
+                "estimatedTokens": 55,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "inspect_anchors",
+                "characters": 216,
+                "estimatedTokens": 54,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_relationships",
+                "characters": 199,
+                "estimatedTokens": 50,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "delete_object",
+                "characters": 179,
+                "estimatedTokens": 45,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_project",
+                "characters": 164,
+                "estimatedTokens": 41,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              }
+            ]
+          },
+          "projectContext": {
+            "userRequest": {
+              "characters": 38,
+              "estimatedTokens": 10,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "stageAndDuration": {
+              "characters": 58,
+              "estimatedTokens": 15,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "registeredTemplates": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "importedArtworkSearch": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assets": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "objects": {
+              "characters": 131565,
+              "estimatedTokens": 32892,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "characters": {
+              "count": 10,
+              "characters": 121634,
+              "estimatedTokens": 30409,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assemblies": {
+              "count": 14,
+              "characters": 7891,
+              "estimatedTokens": 1973,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "keyframes": {
+              "characters": 91284,
+              "estimatedTokens": 22821,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "totalProjectContext": {
+              "characters": 131696,
+              "estimatedTokens": 32924,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            }
+          }
+        }
+      ],
+      "initialEstimatedInputTokens": 45311,
+      "retryCount": 0,
+      "retryEstimatedInputTokens": 0,
+      "cumulativeEstimatedInputTokens": 45311,
+      "repairSuccess": null,
+      "validationFailures": 0,
+      "unsupportedOptimizationCases": [],
+      "beforeEstimatedInputTokens": 87566,
+      "afterEstimatedInputTokens": 45311,
+      "beforeCumulativeEstimatedInputTokens": 87566,
+      "estimatedReductionPercent": 48.26,
+      "cumulativeReductionPercent": 48.26,
+      "providerUsage": [],
+      "measurementMode": "mock request capture with character-count estimates"
+    },
+    {
+      "name": "bicycle-rider-interaction",
+      "mode": "scene",
+      "project": {
+        "objectCount": 4,
+        "characterCount": 2,
+        "assemblyCount": 2,
+        "assetCount": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "messageCount": 2,
+          "systemPrompt": {
+            "characters": 25822,
+            "estimatedTokens": 6456,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "userMessage": {
+            "characters": 30198,
+            "estimatedTokens": 7550,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "retryContext": {
+            "messages": [],
+            "characters": 0,
+            "estimatedTokens": 0,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "estimatedInputTokens": 15952,
+          "toolSchemas": {
+            "total": {
+              "characters": 8615,
+              "estimatedTokens": 2154,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "tools": [
+              {
+                "name": "create_assembly",
+                "characters": 1732,
+                "estimatedTokens": 433,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "analyze_scene_quality",
+                "characters": 929,
+                "estimatedTokens": 233,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "add_object",
+                "characters": 896,
+                "estimatedTokens": 224,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "create_template",
+                "characters": 592,
+                "estimatedTokens": 148,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_property",
+                "characters": 493,
+                "estimatedTokens": 124,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "attach_object",
+                "characters": 401,
+                "estimatedTokens": 101,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "group_objects",
+                "characters": 371,
+                "estimatedTokens": 93,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "define_anchor",
+                "characters": 343,
+                "estimatedTokens": 86,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "preview_animation",
+                "characters": 334,
+                "estimatedTokens": 84,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_parent",
+                "characters": 307,
+                "estimatedTokens": 77,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "detach_object",
+                "characters": 261,
+                "estimatedTokens": 66,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_object_property",
+                "characters": 259,
+                "estimatedTokens": 65,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_scene_duration",
+                "characters": 253,
+                "estimatedTokens": 64,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "duplicate_object",
+                "characters": 241,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "reorder_layer",
+                "characters": 244,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "ungroup_assembly",
+                "characters": 220,
+                "estimatedTokens": 55,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "inspect_anchors",
+                "characters": 216,
+                "estimatedTokens": 54,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_relationships",
+                "characters": 199,
+                "estimatedTokens": 50,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "delete_object",
+                "characters": 179,
+                "estimatedTokens": 45,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_project",
+                "characters": 164,
+                "estimatedTokens": 41,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              }
+            ]
+          },
+          "projectContext": {
+            "userRequest": {
+              "characters": 38,
+              "estimatedTokens": 10,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "stageAndDuration": {
+              "characters": 58,
+              "estimatedTokens": 15,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "registeredTemplates": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "importedArtworkSearch": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assets": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "objects": {
+              "characters": 29997,
+              "estimatedTokens": 7500,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "characters": {
+              "count": 2,
+              "characters": 26244,
+              "estimatedTokens": 6561,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assemblies": {
+              "count": 2,
+              "characters": 3754,
+              "estimatedTokens": 939,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "keyframes": {
+              "characters": 21272,
+              "estimatedTokens": 5318,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "totalProjectContext": {
+              "characters": 30128,
+              "estimatedTokens": 7532,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            }
+          }
+        }
+      ],
+      "initialEstimatedInputTokens": 15952,
+      "retryCount": 0,
+      "retryEstimatedInputTokens": 0,
+      "cumulativeEstimatedInputTokens": 15952,
+      "repairSuccess": null,
+      "validationFailures": 0,
+      "unsupportedOptimizationCases": [],
+      "beforeEstimatedInputTokens": 28404,
+      "afterEstimatedInputTokens": 15952,
+      "beforeCumulativeEstimatedInputTokens": 28404,
+      "estimatedReductionPercent": 43.84,
+      "cumulativeReductionPercent": 43.84,
+      "providerUsage": [],
+      "measurementMode": "mock request capture with character-count estimates"
+    },
+    {
+      "name": "scene-retry-context",
+      "mode": "scene",
+      "project": {
+        "objectCount": 4,
+        "characterCount": 2,
+        "assemblyCount": 2,
+        "assetCount": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "messageCount": 2,
+          "systemPrompt": {
+            "characters": 25822,
+            "estimatedTokens": 6456,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "userMessage": {
+            "characters": 20484,
+            "estimatedTokens": 5121,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "retryContext": {
+            "messages": [],
+            "characters": 0,
+            "estimatedTokens": 0,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "estimatedInputTokens": 13067,
+          "toolSchemas": {
+            "total": {
+              "characters": 8615,
+              "estimatedTokens": 2154,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "tools": [
+              {
+                "name": "create_assembly",
+                "characters": 1732,
+                "estimatedTokens": 433,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "analyze_scene_quality",
+                "characters": 929,
+                "estimatedTokens": 233,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "add_object",
+                "characters": 896,
+                "estimatedTokens": 224,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "create_template",
+                "characters": 592,
+                "estimatedTokens": 148,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_property",
+                "characters": 493,
+                "estimatedTokens": 124,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "attach_object",
+                "characters": 401,
+                "estimatedTokens": 101,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "group_objects",
+                "characters": 371,
+                "estimatedTokens": 93,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "define_anchor",
+                "characters": 343,
+                "estimatedTokens": 86,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "preview_animation",
+                "characters": 334,
+                "estimatedTokens": 84,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_parent",
+                "characters": 307,
+                "estimatedTokens": 77,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "detach_object",
+                "characters": 261,
+                "estimatedTokens": 66,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_object_property",
+                "characters": 259,
+                "estimatedTokens": 65,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_scene_duration",
+                "characters": 253,
+                "estimatedTokens": 64,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "duplicate_object",
+                "characters": 241,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "reorder_layer",
+                "characters": 244,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "ungroup_assembly",
+                "characters": 220,
+                "estimatedTokens": 55,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "inspect_anchors",
+                "characters": 216,
+                "estimatedTokens": 54,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_relationships",
+                "characters": 199,
+                "estimatedTokens": 50,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "delete_object",
+                "characters": 179,
+                "estimatedTokens": 45,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_project",
+                "characters": 164,
+                "estimatedTokens": 41,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              }
+            ]
+          },
+          "projectContext": {
+            "userRequest": {
+              "characters": 38,
+              "estimatedTokens": 10,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "stageAndDuration": {
+              "characters": 58,
+              "estimatedTokens": 15,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "registeredTemplates": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "importedArtworkSearch": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assets": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "objects": {
+              "characters": 20283,
+              "estimatedTokens": 5071,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "characters": {
+              "count": 2,
+              "characters": 17970,
+              "estimatedTokens": 4493,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assemblies": {
+              "count": 2,
+              "characters": 2314,
+              "estimatedTokens": 579,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "keyframes": {
+              "characters": 12100,
+              "estimatedTokens": 3025,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "totalProjectContext": {
+              "characters": 20414,
+              "estimatedTokens": 5104,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            }
+          }
+        },
+        {
+          "attempt": 2,
+          "messageCount": 2,
+          "systemPrompt": {
+            "characters": 25822,
+            "estimatedTokens": 6456,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "userMessage": {
+            "characters": 2494,
+            "estimatedTokens": 624,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "retryContext": {
+            "messages": [],
+            "characters": 0,
+            "estimatedTokens": 0,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "estimatedInputTokens": 7837,
+          "toolSchemas": {
+            "total": {
+              "characters": 8615,
+              "estimatedTokens": 2154,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "tools": [
+              {
+                "name": "create_assembly",
+                "characters": 1732,
+                "estimatedTokens": 433,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "analyze_scene_quality",
+                "characters": 929,
+                "estimatedTokens": 233,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "add_object",
+                "characters": 896,
+                "estimatedTokens": 224,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "create_template",
+                "characters": 592,
+                "estimatedTokens": 148,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_property",
+                "characters": 493,
+                "estimatedTokens": 124,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "attach_object",
+                "characters": 401,
+                "estimatedTokens": 101,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "group_objects",
+                "characters": 371,
+                "estimatedTokens": 93,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "define_anchor",
+                "characters": 343,
+                "estimatedTokens": 86,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "preview_animation",
+                "characters": 334,
+                "estimatedTokens": 84,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_parent",
+                "characters": 307,
+                "estimatedTokens": 77,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "detach_object",
+                "characters": 261,
+                "estimatedTokens": 66,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_object_property",
+                "characters": 259,
+                "estimatedTokens": 65,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_scene_duration",
+                "characters": 253,
+                "estimatedTokens": 64,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "duplicate_object",
+                "characters": 241,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "reorder_layer",
+                "characters": 244,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "ungroup_assembly",
+                "characters": 220,
+                "estimatedTokens": 55,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "inspect_anchors",
+                "characters": 216,
+                "estimatedTokens": 54,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_relationships",
+                "characters": 199,
+                "estimatedTokens": 50,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "delete_object",
+                "characters": 179,
+                "estimatedTokens": 45,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_project",
+                "characters": 164,
+                "estimatedTokens": 41,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              }
+            ]
+          },
+          "projectContext": {
+            "userRequest": {
+              "characters": 38,
+              "estimatedTokens": 10,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "stageAndDuration": {
+              "characters": 58,
+              "estimatedTokens": 15,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "registeredTemplates": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "importedArtworkSearch": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assets": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "objects": {
+              "characters": 1157,
+              "estimatedTokens": 290,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "characters": {
+              "count": 0,
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assemblies": {
+              "count": 1,
+              "characters": 1157,
+              "estimatedTokens": 290,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "keyframes": {
+              "characters": 390,
+              "estimatedTokens": 98,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "totalProjectContext": {
+              "characters": 1400,
+              "estimatedTokens": 350,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            }
+          }
+        }
+      ],
+      "initialEstimatedInputTokens": 13067,
+      "retryCount": 1,
+      "retryEstimatedInputTokens": 7837,
+      "cumulativeEstimatedInputTokens": 20904,
+      "repairSuccess": null,
+      "validationFailures": 0,
+      "unsupportedOptimizationCases": [],
+      "beforeEstimatedInputTokens": 23333,
+      "afterEstimatedInputTokens": 13067,
+      "beforeCumulativeEstimatedInputTokens": 46666,
+      "estimatedReductionPercent": 44,
+      "cumulativeReductionPercent": 55.21,
+      "providerUsage": [],
+      "measurementMode": "mock request capture with character-count estimates"
+    },
+    {
+      "name": "scene-repair",
+      "mode": "repair",
+      "project": {
+        "objectCount": 48,
+        "characterCount": 10,
+        "assemblyCount": 14,
+        "assetCount": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "messageCount": 2,
+          "systemPrompt": {
+            "characters": 16244,
+            "estimatedTokens": 4061,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "userMessage": {
+            "characters": 131771,
+            "estimatedTokens": 32943,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "retryContext": {
+            "messages": [],
+            "characters": 0,
+            "estimatedTokens": 0,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "estimatedInputTokens": 42681,
+          "toolSchemas": {
+            "total": {
+              "characters": 2348,
+              "estimatedTokens": 587,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "tools": [
+              {
+                "name": "analyze_scene_quality",
+                "characters": 929,
+                "estimatedTokens": 233,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_property",
+                "characters": 493,
+                "estimatedTokens": 124,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_character_transform",
+                "characters": 264,
+                "estimatedTokens": 66,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_object_property",
+                "characters": 259,
+                "estimatedTokens": 65,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "reorder_layer",
+                "characters": 244,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_project",
+                "characters": 164,
+                "estimatedTokens": 41,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              }
+            ]
+          },
+          "projectContext": {
+            "userRequest": {
+              "characters": 43,
+              "estimatedTokens": 11,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "stageAndDuration": {
+              "characters": 58,
+              "estimatedTokens": 15,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "registeredTemplates": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "importedArtworkSearch": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assets": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "objects": {
+              "characters": 131565,
+              "estimatedTokens": 32892,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "characters": {
+              "count": 10,
+              "characters": 121634,
+              "estimatedTokens": 30409,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assemblies": {
+              "count": 14,
+              "characters": 7891,
+              "estimatedTokens": 1973,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "keyframes": {
+              "characters": 91284,
+              "estimatedTokens": 22821,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "totalProjectContext": {
+              "characters": 131696,
+              "estimatedTokens": 32924,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            }
+          }
+        }
+      ],
+      "initialEstimatedInputTokens": 42681,
+      "retryCount": 0,
+      "retryEstimatedInputTokens": 0,
+      "cumulativeEstimatedInputTokens": 42681,
+      "repairSuccess": true,
+      "validationFailures": 0,
+      "unsupportedOptimizationCases": [],
+      "beforeEstimatedInputTokens": 86737,
+      "afterEstimatedInputTokens": 42681,
+      "beforeCumulativeEstimatedInputTokens": 86737,
+      "estimatedReductionPercent": 50.79,
+      "cumulativeReductionPercent": 50.79,
+      "providerUsage": [],
+      "measurementMode": "mock request capture with character-count estimates"
+    },
+    {
+      "name": "template-heavy-search",
+      "mode": "scene",
+      "project": {
+        "objectCount": 0,
+        "characterCount": 0,
+        "assemblyCount": 0,
+        "assetCount": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "messageCount": 2,
+          "systemPrompt": {
+            "characters": 38685,
+            "estimatedTokens": 9672,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "userMessage": {
+            "characters": 594,
+            "estimatedTokens": 149,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "retryContext": {
+            "messages": [],
+            "characters": 0,
+            "estimatedTokens": 0,
+            "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+          },
+          "estimatedInputTokens": 10947,
+          "toolSchemas": {
+            "total": {
+              "characters": 21478,
+              "estimatedTokens": 5370,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "tools": [
+              {
+                "name": "create_assembly",
+                "characters": 1732,
+                "estimatedTokens": 433,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "follow_path",
+                "characters": 1379,
+                "estimatedTokens": 345,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "coordinate_rider",
+                "characters": 1368,
+                "estimatedTokens": 342,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "apply_character_emotion_sequence",
+                "characters": 1238,
+                "estimatedTokens": 310,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "walk_path",
+                "characters": 1128,
+                "estimatedTokens": 282,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "apply_character_gesture_sequence",
+                "characters": 1090,
+                "estimatedTokens": 273,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "analyze_scene_quality",
+                "characters": 929,
+                "estimatedTokens": 233,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "apply_character_gesture",
+                "characters": 921,
+                "estimatedTokens": 231,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "apply_character_interaction",
+                "characters": 914,
+                "estimatedTokens": 229,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "add_object",
+                "characters": 896,
+                "estimatedTokens": 224,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "transition_motion",
+                "characters": 896,
+                "estimatedTokens": 224,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "apply_character_expression",
+                "characters": 842,
+                "estimatedTokens": 211,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "dismount_rider",
+                "characters": 782,
+                "estimatedTokens": 196,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "apply_character_pose",
+                "characters": 599,
+                "estimatedTokens": 150,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "create_template",
+                "characters": 592,
+                "estimatedTokens": 148,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "apply_character_sequence",
+                "characters": 591,
+                "estimatedTokens": 148,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_property",
+                "characters": 493,
+                "estimatedTokens": 124,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "apply_character_action",
+                "characters": 452,
+                "estimatedTokens": 113,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "add_character",
+                "characters": 414,
+                "estimatedTokens": 104,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "attach_object",
+                "characters": 401,
+                "estimatedTokens": 101,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "group_objects",
+                "characters": 371,
+                "estimatedTokens": 93,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "define_anchor",
+                "characters": 343,
+                "estimatedTokens": 86,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "preview_animation",
+                "characters": 334,
+                "estimatedTokens": 84,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_component_parent",
+                "characters": 307,
+                "estimatedTokens": 77,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "detach_object",
+                "characters": 261,
+                "estimatedTokens": 66,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_character_transform",
+                "characters": 264,
+                "estimatedTokens": 66,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_object_property",
+                "characters": 259,
+                "estimatedTokens": 65,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "set_scene_duration",
+                "characters": 253,
+                "estimatedTokens": 64,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "duplicate_object",
+                "characters": 241,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "reorder_layer",
+                "characters": 244,
+                "estimatedTokens": 61,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "ungroup_assembly",
+                "characters": 220,
+                "estimatedTokens": 55,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "inspect_anchors",
+                "characters": 216,
+                "estimatedTokens": 54,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_relationships",
+                "characters": 199,
+                "estimatedTokens": 50,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "delete_object",
+                "characters": 179,
+                "estimatedTokens": 45,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              },
+              {
+                "name": "validate_project",
+                "characters": 164,
+                "estimatedTokens": 41,
+                "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+              }
+            ]
+          },
+          "projectContext": {
+            "userRequest": {
+              "characters": 53,
+              "estimatedTokens": 14,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "stageAndDuration": {
+              "characters": 58,
+              "estimatedTokens": 15,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "registeredTemplates": {
+              "characters": 378,
+              "estimatedTokens": 95,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "importedArtworkSearch": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assets": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "objects": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "characters": {
+              "count": 0,
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "assemblies": {
+              "count": 0,
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "keyframes": {
+              "characters": 2,
+              "estimatedTokens": 1,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            },
+            "totalProjectContext": {
+              "characters": 509,
+              "estimatedTokens": 128,
+              "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+            }
+          }
+        }
+      ],
+      "initialEstimatedInputTokens": 10947,
+      "retryCount": 0,
+      "retryEstimatedInputTokens": 0,
+      "cumulativeEstimatedInputTokens": 10947,
+      "repairSuccess": null,
+      "validationFailures": 0,
+      "unsupportedOptimizationCases": [],
+      "beforeEstimatedInputTokens": 12903,
+      "afterEstimatedInputTokens": 10947,
+      "beforeCumulativeEstimatedInputTokens": 12903,
+      "estimatedReductionPercent": 15.16,
+      "cumulativeReductionPercent": 15.16,
+      "providerUsage": [],
+      "measurementMode": "mock request capture with character-count estimates"
+    }
+  ],
+  "instructionChangeSummary": [
+    "Consolidated scene identity, object/asset rules, and requested-object audit instructions.",
+    "Compressed coordinate and template-bounds guidance into explicit short rules.",
+    "Consolidated park composition and curved-path constraints.",
+    "Consolidated character action, gesture, walking, and wheel-coupling guidance.",
+    "Consolidated emotional performance and paired-interaction guidance.",
+    "Preserved repair-only restrictions and final validation requirements.",
+    "Preserved dynamic tool selection and retry architecture."
+  ],
+  "unsupportedOptimizationCases": [],
+  "liveProviderValidation": "Pending",
+  "regressionEvidence": {
+    "unitTests": {
+      "total": 156,
+      "passed": 156,
+      "failed": 0
+    },
+    "productionBuild": "Passed",
+    "registeredTools": 37,
+    "retryBound": 2,
+    "failedRepairCommits": 0,
+    "atomicRollback": "Verified by isolated project execution and validation tests"
+  },
+  "beforeAfterComparison": [
+    {
+      "name": "empty",
+      "beforeCumulativeEstimatedInputTokens": 9158,
+      "afterCumulativeEstimatedInputTokens": 7201,
+      "estimatedReductionPercent": 21.37
+    },
+    {
+      "name": "small-park-2-characters",
+      "beforeCumulativeEstimatedInputTokens": 15023,
+      "afterCumulativeEstimatedInputTokens": 13067,
+      "estimatedReductionPercent": 13.02
+    },
+    {
+      "name": "medium-park-24-objects",
+      "beforeCumulativeEstimatedInputTokens": 15646,
+      "afterCumulativeEstimatedInputTokens": 13689,
+      "estimatedReductionPercent": 12.51
+    },
+    {
+      "name": "large-animated-project",
+      "beforeCumulativeEstimatedInputTokens": 47268,
+      "afterCumulativeEstimatedInputTokens": 45311,
+      "estimatedReductionPercent": 4.14
+    },
+    {
+      "name": "bicycle-rider-interaction",
+      "beforeCumulativeEstimatedInputTokens": 17909,
+      "afterCumulativeEstimatedInputTokens": 15952,
+      "estimatedReductionPercent": 10.93
+    },
+    {
+      "name": "scene-retry-context",
+      "beforeCumulativeEstimatedInputTokens": 30348,
+      "afterCumulativeEstimatedInputTokens": 20904,
+      "estimatedReductionPercent": 31.12
+    },
+    {
+      "name": "scene-repair",
+      "beforeCumulativeEstimatedInputTokens": 130286,
+      "afterCumulativeEstimatedInputTokens": 42681,
+      "estimatedReductionPercent": 67.24
+    },
+    {
+      "name": "template-heavy-search",
+      "beforeCumulativeEstimatedInputTokens": null,
+      "afterCumulativeEstimatedInputTokens": 10947,
+      "estimatedReductionPercent": null
+    }
+  ],
+  "systemPromptComparison": [
+    {
+      "name": "empty",
+      "original": {
+        "characters": 33634,
+        "estimatedTokens": 8409,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "optimized": {
+        "characters": 25822,
+        "estimatedTokens": 6456,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "characterReduction": 7812,
+      "estimatedTokenReduction": 1953,
+      "estimatedReductionPercent": 23.23
+    },
+    {
+      "name": "small-park-2-characters",
+      "original": {
+        "characters": 33634,
+        "estimatedTokens": 8409,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "optimized": {
+        "characters": 25822,
+        "estimatedTokens": 6456,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "characterReduction": 7812,
+      "estimatedTokenReduction": 1953,
+      "estimatedReductionPercent": 23.23
+    },
+    {
+      "name": "medium-park-24-objects",
+      "original": {
+        "characters": 33634,
+        "estimatedTokens": 8409,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "optimized": {
+        "characters": 25822,
+        "estimatedTokens": 6456,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "characterReduction": 7812,
+      "estimatedTokenReduction": 1953,
+      "estimatedReductionPercent": 23.23
+    },
+    {
+      "name": "large-animated-project",
+      "original": {
+        "characters": 33634,
+        "estimatedTokens": 8409,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "optimized": {
+        "characters": 25822,
+        "estimatedTokens": 6456,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "characterReduction": 7812,
+      "estimatedTokenReduction": 1953,
+      "estimatedReductionPercent": 23.23
+    },
+    {
+      "name": "bicycle-rider-interaction",
+      "original": {
+        "characters": 33634,
+        "estimatedTokens": 8409,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "optimized": {
+        "characters": 25822,
+        "estimatedTokens": 6456,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "characterReduction": 7812,
+      "estimatedTokenReduction": 1953,
+      "estimatedReductionPercent": 23.23
+    },
+    {
+      "name": "scene-retry-context",
+      "original": {
+        "characters": 33634,
+        "estimatedTokens": 8409,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "optimized": {
+        "characters": 25822,
+        "estimatedTokens": 6456,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "characterReduction": 7812,
+      "estimatedTokenReduction": 1953,
+      "estimatedReductionPercent": 23.23
+    },
+    {
+      "name": "scene-repair",
+      "original": {
+        "characters": 18063,
+        "estimatedTokens": 4516,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "optimized": {
+        "characters": 16244,
+        "estimatedTokens": 4061,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "characterReduction": 1819,
+      "estimatedTokenReduction": 455,
+      "estimatedReductionPercent": 10.08
+    },
+    {
+      "name": "template-heavy-search",
+      "original": {
+        "characters": 46497,
+        "estimatedTokens": 11625,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "optimized": {
+        "characters": 38685,
+        "estimatedTokens": 9672,
+        "tokenSource": "character-count/4 estimate; exact provider usage is reported separately"
+      },
+      "characterReduction": 7812,
+      "estimatedTokenReduction": 1953,
+      "estimatedReductionPercent": 16.8
+    }
+  ]
+}
