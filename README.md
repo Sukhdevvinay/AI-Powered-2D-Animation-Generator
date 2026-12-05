@@ -1,9 +1,9 @@
-
-<img width="822" height="463" alt="Screenshot 2026-10-25 112256" src="https://github.com/user-attachments/assets/1fd414af-f92e-4a82-a033-cf4b44bf2a83" />
-<img width="997" height="556" alt="Screenshot 2026-10-25 174642" src="https://github.com/user-attachments/assets/a4838477-b787-40d0-94f6-d99ec7c33de2" />
+<img width="1917" height="925" alt="image" src="https://github.com/user-attachments/assets/3f156085-ebfd-459b-ada8-841b8a5cb96e" />
+<img width="1917" height="1018" alt="Screenshot 2026-12-05 132940" src="https://github.com/user-attachments/assets/478a5f90-a90e-4f43-973c-8c929905d86f" />
 <img width="1852" height="910" alt="Screenshot 2026-12-02 151059" src="https://github.com/user-attachments/assets/ff73c47b-d723-4ea7-850e-72678bfd0f68" />
 <img width="1852" height="841" alt="Screenshot 2026-12-02 151145" src="https://github.com/user-attachments/assets/2426cf6e-5078-4d30-9ae2-5234a1bbf458" />
 <img width="1852" height="843" alt="Screenshot 2026-12-02 151122" src="https://github.com/user-attachments/assets/07003497-fcb0-4022-b8d7-88e5279e9b6e" />
+<img width="352" height="915" alt="Screenshot 2026-11-30 121735" src="https://github.com/user-attachments/assets/48230232-d907-460e-9219-265de5c5e242" />
 
 
 # Animator
