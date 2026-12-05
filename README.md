@@ -1,3 +1,11 @@
+
+<img width="822" height="463" alt="Screenshot 2026-10-25 112256" src="https://github.com/user-attachments/assets/1fd414af-f92e-4a82-a033-cf4b44bf2a83" />
+<img width="997" height="556" alt="Screenshot 2026-10-25 174642" src="https://github.com/user-attachments/assets/a4838477-b787-40d0-94f6-d99ec7c33de2" />
+<img width="1852" height="910" alt="Screenshot 2026-12-02 151059" src="https://github.com/user-attachments/assets/ff73c47b-d723-4ea7-850e-72678bfd0f68" />
+<img width="1852" height="841" alt="Screenshot 2026-12-02 151145" src="https://github.com/user-attachments/assets/2426cf6e-5078-4d30-9ae2-5234a1bbf458" />
+<img width="1852" height="843" alt="Screenshot 2026-12-02 151122" src="https://github.com/user-attachments/assets/07003497-fcb0-4022-b8d7-88e5279e9b6e" />
+
+
 # Animator
 
 React, Vite, and Konva 2D animation editor with a server-side AI animation planner.
